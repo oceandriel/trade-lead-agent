@@ -1,0 +1,31 @@
+{
+  "company_name": "Sunrise Industrial Co., Ltd.",
+  "sender_title": "Export Sales Manager",
+  "products": [
+    "Commercial LED High Bay Lights",
+    "Solar Street Lights",
+    "IP66 Waterproof Outdoor Floodlights"
+  ],
+  "value_propositions": [
+    "CE / RoHS / ENEC certified for EU and global markets",
+    "5-year warranty with 160 lm/W high efficiency",
+    "OEM/ODM customization with low MOQ starting from 50 pcs",
+    "Fast 15-day lead time for standard models"
+  ],
+  "ideal_customer_types": [
+    "Lighting Distributor",
+    "Electrical Wholesaler",
+    "Solar / Engineering Contractor",
+    "Hardware & Building Material Importer"
+  ],
+  "excluded_customer_types": [
+    "Small local repair shop",
+    "Restaurant / Cafe / Personal blog",
+    "Pure B2C retail end-consumer"
+  ],
+  "target_regions": ["Europe", "North America", "Middle East", "Australia"],
+  "email_language": "English",
+  "email_tone": "concise, professional, consultative, non-pushy, under 160 words",
+  "call_to_action": "Ask if they are open to receiving our latest product catalog & wholesale price list, or a 10-minute intro call.",
+  "signature": "Best regards,\nAlex Wang\nExport Sales Manager | Sunrise Industrial Co., Ltd.\nWebsite: https://example.com | WhatsApp: +86-138-0000-0000"
+}
